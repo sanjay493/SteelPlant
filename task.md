@@ -1,0 +1,29 @@
+# Task List: Steel Plant Blast Furnace Performance Monitoring
+
+- [x] Initialize frontend and backend structures
+  - [x] Initialize Next.js project in `frontend/`
+  - [x] Initialize Python backend in `backend/` and configure virtual environment
+- [x] Implement backend code
+  - [x] Database configuration (`backend/app/database.py`)
+  - [x] SQLAlchemy models (`backend/app/models.py`)
+  - [x] Pydantic validation schemas (`backend/app/schemas.py`)
+  - [x] CRUD utilities (`backend/app/crud.py`)
+  - [x] REST API router and endpoints (`backend/app/main.py`)
+  - [x] Mock data seeder script (`backend/app/seed.py`)
+  - [x] Backend tests (`backend/app/test_main.py`)
+- [x] Implement open-source stubs and documentation
+  - [x] General README explaining the open-source goals (`predictive_models/README.md`)
+  - [x] Converter drop sensor simulation model stub (`predictive_models/converter_drop_sensor/predict.py`)
+  - [x] Reheating furnace slab temperature model stub (`predictive_models/reheating_furnace/slab_temp.py`)
+  - [x] Coal blending linear optimizer model stub (`predictive_models/coal_blending/optimizer.py`)
+- [x] Implement Next.js frontend pages and styling
+  - [x] Clean up Next.js default setup and disable Tailwind CSS
+  - [x] Implement design tokens and glassmorphism styling (`frontend/app/globals.css`)
+  - [x] Create layout shell with responsive navigation (`frontend/app/layout.tsx`)
+  - [x] Develop interactive metrics, filters, and custom SVG charts on the main dashboard (`frontend/app/page.tsx`)
+  - [x] Develop the data entry form for logging blast furnace reports (`frontend/app/add-report/page.tsx`)
+  - [x] Develop the simulator interface for the predictive models (`frontend/app/predictive-models/page.tsx`)
+- [x] Verification and Testing
+  - [x] Seed database and run backend tests
+  - [x] Verify frontend dashboard fetches and displays data correctly
+  - [x] Perform security and responsiveness reviews
